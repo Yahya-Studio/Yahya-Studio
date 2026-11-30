@@ -11,8 +11,6 @@
 
 Building modern web applications, cross-platform mobile apps, and reliable backend systems with a focus on clean code, thoughtful UI/UX, and maintainable architecture.
 
-[GitHub](https://github.com/Yahya-Studio) · [Email](mailto:yhyyalkhzan@gmail.com)
-
 </div>
 
 ---
@@ -115,8 +113,7 @@ I value clean architecture, practical problem-solving, security, and continuous 
 
 ## 📫 Contact
 
-- **GitHub:** [@Yahya-Studio](https://github.com/Yahya-Studio)
-- **Email:** [yhyyalkhzan@gmail.com](mailto:yhyyalkhzan@gmail.com)
+- **WhatsApp:** [+967771097635](https://wa.me/967771097635)
 
 ---
 
