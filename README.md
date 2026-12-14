@@ -97,19 +97,6 @@ I value clean architecture, practical problem-solving, security, and continuous 
 - Image classification integrations
 - Third-party APIs and automation
 
-## 📊 GitHub Overview
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Yahya-Studio&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub statistics" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yahya-Studio&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Most-used programming languages" />
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=Yahya-Studio&theme=tokyonight&hide_border=true" height="165" alt="GitHub contribution streak" />
-
-</div>
 
 ## 📫 Contact
 
